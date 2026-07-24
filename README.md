@@ -1,16 +1,148 @@
-# React + Vite
+# 🛍️ Smart Product Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Smart Product Explorer is a responsive web application that enables users to browse, search, and explore products through a clean and intuitive interface. The application fetches product data from an API and provides detailed product information, helping users discover products efficiently.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔍 Search products by name
+- 📦 Browse a wide range of products
+- 🏷️ View product details including title, price, category, and description
+- 🖼️ Display high-quality product images
+- ⭐ View product ratings
+- 📱 Fully responsive design
+- ⚡ Fast and interactive user experience
+- ❌ Error handling and loading indicators
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js
+- **Styling:** Tailwind CSS / CSS
+- **API:** Fake Store API
+- **HTTP Client:** Fetch API / Axios
+
+---
+
+## 📂 Project Structure
+
+```
+Smart-Product-Explorer/
+│── public/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│── package.json
+│── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/smart-product-explorer.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd smart-product-explorer
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 API
+
+This project uses the **Fake Store API** to retrieve product data.
+
+Example Endpoint:
+
+```
+https://fakestoreapi.com/products
+```
+
+---
+
+## 📸 Screenshots
+
+_Add screenshots of the application here._
+
+---
+
+## 🌟 Future Enhancements
+
+- Product Filtering by Category
+- Price Range Filter
+- Product Sorting
+- Wishlist Feature
+- Shopping Cart Integration
+- Product Comparison
+- User Authentication
+- Dark Mode
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Shreyas A S**
+
+- GitHub: https://github.com/shreyasaele2032
+
+---
+
+⭐ If you found this project useful, don't forget to star the repository!
